@@ -1,0 +1,5 @@
+colors = ("Red", "Green", "Blue")
+print(colors)
+print(colors[0])
+print(colors[1])
+print(colors[2])
